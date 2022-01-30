@@ -13,6 +13,14 @@ I have included the Hex file in case future changes to the Arduino environment p
 You can go here to open the project in the EasyEda editor and get a BOM:
 [EasyEda project link](https://easyeda.com/Rick100/attiny85-ir_motor_copy)
 
+Schematic:
+
+![](https://github.com/Rick-100/Single-motor-3-function-toy-robot-ATTINY85-version/blob/main/images/schem.png)
+
+Board:
+
+![](https://github.com/Rick-100/Single-motor-3-function-toy-robot-ATTINY85-version/blob/main/images/board.png)
+
 More links coming...
 
 
