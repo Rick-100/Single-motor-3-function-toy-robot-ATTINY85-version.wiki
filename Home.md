@@ -6,6 +6,8 @@ This 3d printed project is a remote controlled toy robot that is driven by a sin
 
  You will need some special hardware for the build. The two 51 mm brass shafts are cut from 1/8 inch rod but 3MM should work. I used 1/8 inch brass welding rod from a Tractor Supply. The screws are 3MM X 20MM and 3MM X 12MM button head machine screws. I got them off Ebay.You may have to cut the two 3mm screws, that mount the board carrier to the frame, down to 10 mm. A 3.1 MM wheel collars for rc airplanes is used to make the switch cam easily adjustable. I will include a switch cam that doesn't need the collar in the STL files also. Some double sided tape for mounting the switch and pcb. A spring from ball point pen.Some small rubber bands. I found them next to the hair combs at Wal Mart. Super glue. A 3mm drill. A 6mm tap. O rings for tires. I got the O rings in an O ring kit fro Harbor Freight. The inside diameter is approximately 26 mm. Some female Dupont connectors to connect the switch and the motor to the controller board.
 
+
+
 More links coming...
 
 
