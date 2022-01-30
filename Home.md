@@ -8,7 +8,7 @@ This 3d printed project is a remote controlled toy robot that is driven by a sin
 
 I have included the Hex file in case future changes to the Arduino environment produce code with the wrong timing. Here are the Arduino Tools menu options I used:
 
-
+![](https://github.com/Rick-100/Single-motor-3-function-toy-robot-ATTINY85-version/blob/main/images/settings.png)
 
 More links coming...
 
