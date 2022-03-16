@@ -40,6 +40,6 @@ Board:
 I've built another robot that has only 2 functions. It can drive forward or spin on it's axis for steering. For controlling this robot use the attiny85_sony_ir_basic_pwm.ino or attiny85_sony_ir_basic_pwm.hex files. It doesn't require the switch.
 
 Here's a video of this version of the robot:
-
+https://youtu.be/TWOMCni3EWI
 
 
